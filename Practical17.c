@@ -1,0 +1,16 @@
+// Practical 17: Print the 6x6 number multiplication table pattern
+
+#include <stdio.h>
+
+int main() {
+    int row, column;
+
+    for (row = 1; row <= 6; row++) {
+        for (column = 1; column <= 6; column++) {
+            printf("%-4d", row * column);
+        }
+        printf("\n");
+    }
+
+    return 0;
+}
